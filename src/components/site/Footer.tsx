@@ -1,9 +1,23 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import {
+  ArrowUpRight,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import logo from "@/assets/logo.jpg";
+import webauraMark from "@/assets/webaura-mark.webp";
 import { company, googleMaps, whatsappLink } from "@/data/venmax";
 import { legalLinks } from "./LegalPage";
 import { contactInfo, useSiteSettings } from "@/lib/site-settings";
+
+/** WebAura — the studio that designed and built this website. Change this one
+ * value when WebAura moves to its permanent domain. */
+const WEBAURA_URL = "https://webaura.ngaatendwew.workers.dev/";
 
 const links = [
   { to: "/fleet", label: "Fleet" },
@@ -168,6 +182,36 @@ export function Footer() {
             ))}
           </nav>
         </div>
+        <p className="mt-5 flex flex-wrap items-center gap-1.5 text-[0.7rem] tracking-wide text-navy-foreground/45">
+          <span>Website designed &amp; developed by</span>
+          <a
+            href={WEBAURA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WebAura (opens in a new tab)"
+            className="group inline-flex items-center gap-1 rounded-sm font-semibold tracking-normal opacity-90 transition-opacity hover:opacity-100 focus-visible:opacity-100"
+          >
+            <img
+              src={webauraMark}
+              alt=""
+              aria-hidden="true"
+              width={18}
+              height={10}
+              loading="lazy"
+              className="h-2.5 w-auto"
+            />
+            <span className="text-[0.78rem]">
+              <span className="text-[#e8edf5]">Web</span>
+              <span className="bg-gradient-to-r from-[#1263ff] to-[#28d2ff] bg-clip-text text-transparent">
+                Aura
+              </span>
+            </span>
+            <ArrowUpRight
+              aria-hidden="true"
+              className="h-3 w-3 text-[#28d2ff] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            />
+          </a>
+        </p>
       </div>
     </footer>
   );
