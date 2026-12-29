@@ -15,9 +15,8 @@ import { company, googleMaps, whatsappLink } from "@/data/venmax";
 import { legalLinks } from "./LegalPage";
 import { contactInfo, useSiteSettings } from "@/lib/site-settings";
 
-/** WebAura — the studio that designed and built this website. Change this one
- * value when WebAura moves to its permanent domain. */
-const WEBAURA_URL = "https://webaura.ngaatendwew.workers.dev/";
+/** WebAura — the studio that designed and built this website. */
+const WEBAURA_URL = "https://webaura.co.zw/";
 
 const links = [
   { to: "/fleet", label: "Fleet" },
